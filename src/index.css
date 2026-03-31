@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+body{
+    background-color: lab(97.06% 2.34 0.82);
+}

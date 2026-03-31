@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name": "Resume Builder Pro",
+    "description": "Create professional resumes with advanced templates and AI suggestions.",
+    "price": 9.99,
+    "period": "monthly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "100+ templates",
+      "ATS optimization",
+      "Export to PDF"
+    ],
+    "image": "https://i.ibb.co.com/TDyW8gwK/resume-942748.png"
+  },
+  {
+    "id": 2,
+    "name": "Portfolio Website Kit",
+    "description": "Build your personal portfolio website easily with modern designs.",
+    "price": 19.99,
+    "period": "one-time",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": [
+      "Responsive design",
+      "Custom domain",
+      "SEO optimized"
+    ],
+    "image": "https://i.ibb.co.com/VYxtfPD5/professional-portfolio-3476457-1.png"
+  },
+  {
+    "id": 3,
+    "name": "Social Media Scheduler",
+    "description": "Schedule and manage posts across multiple social platforms.",
+    "price": 14.99,
+    "period": "monthly",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "Auto posting",
+      "Analytics dashboard",
+      "Multi-platform support"
+    ],
+    "image": "https://i.ibb.co.com/TqHZpmZk/content-calendar-18384689.png"
+  },
+  {
+    "id": 4,
+    "name": "E-commerce Starter Pack",
+    "description": "Launch your online store quickly with ready-made templates.",
+    "price": 49.99,
+    "period": "one-time",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "Payment integration",
+      "Product management",
+      "Order tracking"
+    ],
+    "image": "https://i.ibb.co.com/C5VmGrRp/e-business-10364483.png"
+  },
+  {
+    "id": 5,
+    "name": "Cloud Storage Plus",
+    "description": "Secure and fast cloud storage solution for personal and business use.",
+    "price": 4.99,
+    "period": "monthly",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": [
+      "1TB storage",
+      "File sharing",
+      "Data encryption"
+    ],
+    "image": "https://i.ibb.co.com/fdhDSy3Y/cloud-folder-6834776.png"
+  },
+  {
+    "id": 6,
+    "name": "Online Course Platform",
+    "description": "Create and sell your own courses with ease.",
+    "price": 29.99,
+    "period": "yearly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "Video hosting",
+      "Student analytics",
+      "Payment gateway"
+    ],
+    "image": "https://i.ibb.co.com/DDrbmhcm/video-10650916.png"
+  },
+  {
+    "id": 7,
+    "name": "Graphic Design Toolkit",
+    "description": "A complete set of tools and assets for designers.",
+    "price": 24.99,
+    "period": "one-time",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "Icons & illustrations",
+      "Editable templates",
+      "High-resolution assets"
+    ],
+    "image": "https://i.ibb.co.com/nMHbCXKs/web-design-12700369.png"
+  },
+  {
+    "id": 8,
+    "name": "Email Marketing Suite",
+    "description": "Grow your audience with powerful email campaigns.",
+    "price": 12.99,
+    "period": "monthly",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": [
+      "Email templates",
+      "Automation",
+      "Performance tracking"
+    ],
+    "image": "https://i.ibb.co.com/JjwLVpMS/email-marketing-18574670.png"
+  },
+  {
+    "id": 9,
+    "name": "AI Cover Letter Maker",
+    "description": "Generate personalized cover letters in minutes with AI-powered suggestions.",
+    "price": 7.99,
+    "period": "monthly",
+    "tag": "best seller",
+    "tagType": "best_seller",
+    "features": [
+      "AI recommendations",
+      "Multiple templates",
+      "Download as PDF"
+    ],
+    "image": "https://i.ibb.co.com/1YGqXmQy/ai-5278402.png"
+  }
+]
